@@ -1,0 +1,13 @@
+raw_cars:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/Cars Datasets 2025.csv
+  load_args:
+    encoding: latin-1
+
+cleaned_cars:
+  type: pandas.ParquetDataset
+  filepath: data/03_primary/cleaned_cars.parquet
+
+company_summary:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/company_summary.parquet
